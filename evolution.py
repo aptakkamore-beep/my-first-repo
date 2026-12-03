@@ -1,10 +1,6 @@
 import random
 import string
 
-TARGET = input("Enter the string to evolve to: ")
-GENES = string.ascii_letters + import random
-import string
-
 TARGET = input("Enter the target for evolution: ")
 GENES = string.ascii_letters + string.digits + string.punctuation + " "
 POPULATION_SIZE = 100
@@ -23,7 +19,6 @@ def mutate(individual):
     for i in range(len(individual)):
         if random.random() < MUTATION_RATE:
             individual[i] = random_chars()
-
     return individual
 
 def crossover(p1, p2):
